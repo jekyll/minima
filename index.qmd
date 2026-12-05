@@ -11,6 +11,9 @@ about:
     - icon: envelope
       text: Email
       href: mailto:noe.debrois.work@gmail.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/noe-debrois/
     - icon: github
       text: GitHub
       href: https://github.com/NoeDebrois

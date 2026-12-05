@@ -21,6 +21,8 @@ website:
     right:
       - icon: github
         href: https://github.com/NoeDebrois
+      - icon: linkedin
+        href: https://www.linkedin.com/in/noe-debrois/
       - icon: rss
         href: blog.xml
   page-footer:
