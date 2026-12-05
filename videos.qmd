@@ -3,11 +3,5 @@ title: "Videos"
 toc: false
 ---
 
-Videos are hosted on YouTube (or Vimeo) and embedded here: GitHub Pages limits files
-to 100 MB and repositories to about 1 GB, so it is not meant to store video files.
-
-## Introduction to portfolio theory
-
-{{< video https://www.youtube.com/watch?v=REPLACE_ME title="Introduction to portfolio theory" aspect-ratio="16x9" >}}
-
-Short description of the video, with links to the related article.
+Videos on financial mathematics, portfolio management and economics are coming soon.
+Stay tuned!
