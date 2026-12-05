@@ -13,7 +13,7 @@ automatiquement sur GitHub Pages.
 | `blog.qmd` | Liste des articles (générée automatiquement) |
 | `posts/AAAA-MM-JJ-titre/index.qmd` | Un article par dossier |
 | `videos.qmd` | Vidéos (intégrées depuis YouTube / Vimeo) |
-| `cv.qmd`, `files/cv.pdf` | CV en ligne et version PDF |
+| `cv.qmd` | CV en ligne |
 | `images/profile.png` | Photo de profil |
 | `styles.scss` | Personnalisation du style |
 | `_freeze/` | Résultats du code Python déjà exécuté (**à committer**) |

@@ -17,9 +17,6 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/NoeDebrois
-    - icon: file-earmark-pdf
-      text: CV (PDF)
-      href: files/cv.pdf
 ---
 
 Hi, I'm **Noé Debrois**. I work on financial mathematics, portfolio construction and

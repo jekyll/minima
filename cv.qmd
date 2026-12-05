@@ -1,45 +1,188 @@
 ---
 title: "Curriculum Vitae"
-toc: false
+subtitle: "Mathematical Engineer, Quantitative Finance · Paris, France"
+toc: true
+toc-location: right
+toc-depth: 2
 ---
 
-[Download the PDF version](files/cv.pdf){.btn .btn-outline-primary}
+## Profile
 
-## Experience
+Financial mathematics engineer at Allianz Trade, working on credit risk: pricing and
+portfolio loss models, CDS hedging research, and machine learning and deep learning
+(explainable churn model validated by the Group AI Governance Committee). Double degree
+CentraleSupélec and Politecnico di Milano. Fluent in French and English.
+
+## Work experience
+
+### Allianz Trade
 
 ::: cv-entry
-**Job title** — Company, City
-[2024 – present]{.when}
+[*Financial Mathematics Engineer / Data Scientist* · Paris, La Défense]{.what}
+[August 2025 – present]{.when}
 :::
 
-- Main achievement, with a number if possible.
-- Another achievement.
+- **Pricing model R&D.** Co-developed the dependence modelling between two loss types in
+  the Merton and Monte Carlo risk-based pricing model (Gaussian, Clayton and Gumbel
+  copulas; method of moments and maximum likelihood), producing one contract-level loss
+  distribution; presented to Group Risk Modeling for integration into the Group internal
+  model, now moving toward production.
+- **Churn prediction.** Built an explainable churn model (XGBoost, Explainable Boosting
+  Machines, calibrated probabilities) on 7 years of data across 6 business units (UK,
+  Ireland, US, Canada, Brazil, France), replacing an earlier attempt whose false alarms
+  made it unusable; each flag comes with its top reasons.
+- **Governance and adoption.** Model validated by the Group AI Governance Committee and
+  piloted with 20+ account managers; commercial teams use its churn probabilities and
+  drivers to prioritise at-risk contracts alongside the existing renewal process.
+- **Deal analytics.** Analysed the France business unit's largest strategic contracts
+  (about 10% of its premium) and the 10 largest US/Canada contracts: premium adjustments
+  recommended on about half were applied at renewal, and all contracts renewed; supported
+  a live broker negotiation with a quantitative analysis that helped the commercial team
+  win the deal.
+- **Underwriting recommendations.** Recommended contract-parameter changes (excess of
+  loss, thresholds, deductibles) and a risk-based underwriting stance (credit grade,
+  sector, domestic vs export) to restore profitability on about half of the US/Canada
+  contracts with a loss ratio above 100%.
+- **Executive communication.** Presented projects to about 10 board-level audiences
+  (5 Group board, 5 business-unit boards, including the French CEO) and to dozens of
+  commercial and underwriting managers across France, UK/Ireland and US/Canada, in English
+  and French.
 
 ::: cv-entry
-**Job title** — Company, City
-[2022 – 2024]{.when}
+[*Quantitative Researcher Intern (MSc thesis)* · Paris, La Défense]{.what}
+[January 2025 – August 2025]{.when}
 :::
 
-- Achievement.
+- Project with the Allianz Trade Asset Management team: researched a CDS overlay to hedge
+  sector-specific excess credit risk in trade credit insurance. Modelled the long-run
+  link between sector claims and CDS index spreads (mainly iTraxx Crossover, also iTraxx
+  Main and CDX HY/IG) with cointegration (Engle–Granger), estimating a time-varying hedge
+  ratio with OLS, rolling OLS and a Kalman filter (Python, Bloomberg data).
+- Backtested a quarterly roll-over CDS strategy over 2014–2022 (Covid-19 and energy-crisis
+  regimes): its P&L tracks the macro trend of claims, offsetting part of the credit risk;
+  identified the limits (basis risk, relationship breaking under macro shocks, single-name
+  liquidity).
+- Presented the conclusions three times to executives (CIO twice, CFO once, a Group board
+  member); converted the internship into a full-time offer.
+
+::: cv-entry
+[*Mathematical Modeling R&D Intern* · Paris, La Défense]{.what}
+[June 2024 – September 2024]{.when}
+:::
+
+- Extended the Group internal credit risk model (Merton structural model, Monte Carlo)
+  from a 1-year to a 3-year portfolio loss distribution by modelling rating migration
+  risk with Markov chains; presented to the Chief Risk Modeler of the Group Risk Modeling
+  team.
+
+### Intradys & Brest University Hospital
+
+::: cv-entry
+[*Mathematical Modeling & Deep Learning R&D Intern* · Brest, France]{.what}
+[June 2023 – September 2023]{.when}
+:::
+
+- Developed in Python (OpenCV, NumPy) a 3D extension of Poisson Image Blending
+  (PDE-based) to blend synthetic cerebral aneurysms into healthy brain volumes: about
+  10 volumes as a proof of concept for a reusable generation method, delivered
+  independently in 3 months.
+- Reviewed deep learning methods for synthetic medical image generation (GAN variants);
+  presented the proof of concept to the 15-person team, with expert feedback from the CEO.
+
+### Allianz
+
+::: cv-entry
+[*Actuary Intern* · Paris, La Défense]{.what}
+[June 2022 – September 2022]{.when}
+:::
+
+- Analysed and visualised partial surrender behaviour and product performance on a large
+  life insurance dataset; introduced Python in a team working in VBA and macros; presented
+  to about 15 colleagues of Allianz Global Life (Dublin).
 
 ## Education
 
-::: cv-entry
-**MSc in Financial Mathematics** — University
-[2020 – 2022]{.when}
-:::
+### Politecnico di Milano
 
 ::: cv-entry
-**BSc in Mathematics / Economics** — University
-[2017 – 2020]{.when}
+[*MSc Mathematical Engineering, track Quantitative Finance* · Milan, Italy]{.what}
+[2023 – 2025]{.when}
 :::
 
-## Skills
+- Double-degree programme joined from CentraleSupélec.
+- **Thesis:** *Strategic Utilization of CDS Overlay for Hedging Excess Credit Risk within
+  Trade Credit Insurance.*
+- **Coursework:** Mathematical Finance (Black–Scholes, Greeks, American and exotic
+  options, short-rate models), Financial Engineering (credit risk and CDS/CDO, copulas,
+  VaR and Expected Shortfall with backtesting, structured products), Computational Finance
+  (Monte Carlo, Longstaff–Schwartz, finite differences, FFT, Lévy and stochastic
+  volatility models), Stochastic Differential Equations, Stochastic Dynamical Models
+  (Markov chains, MCMC), Non-Parametric Statistics, Machine Learning, Artificial Neural
+  Networks and Deep Learning, Algorithms and Parallel Computing (C++, MPI).
 
-- **Quantitative:** stochastic calculus, Monte Carlo, optimisation, econometrics
-- **Programming:** Python (NumPy, pandas), R, SQL, VBA
-- **Languages:** French (native), English (fluent)
+### CentraleSupélec, Paris-Saclay University
+
+::: cv-entry
+[*MEng, Mathematical Modelling & Financial Mathematics* · Paris, France]{.what}
+[2021 – 2025]{.when}
+:::
+
+- Admitted through the national competitive entrance exam; double-degree programme with
+  Politecnico di Milano (2023–2025).
+- Convergence, Integration & Probability, Partial Differential Equations, Machine
+  Learning, Signal Processing, Control Theory, Optimization, Economics.
+
+### Georges Clemenceau High School
+
+::: cv-entry
+[*Preparatory classes (CPGE) in Mathematics and Physics; BSc equivalent* · Nantes, France]{.what}
+[2019 – 2021]{.when}
+:::
+
+## Projects
+
+- **Solvency II SCR** (team of 2, Python): Monte Carlo projection of a life insurance
+  product (death, lapse, expenses, commissions) with equity, property, interest-rate and
+  mortality shocks, discounted on the EIOPA risk-free curve.
+- **Portfolio construction** (team of 5, MATLAB): built and compared 16 portfolios
+  (constrained mean-variance, resampling, Black–Litterman, maximum diversification, risk
+  entropy, PCA, Expected Shortfall Sharpe); the out-of-sample test showed concentrated
+  maximum-Sharpe portfolios degrading while diversified ones held.
+- **Deep learning challenges** (team of 4, Keras): blood-cell image classification
+  (0.88 test accuracy, stacked ensemble of InceptionResNetV2, EfficientNetV2B3 and
+  MobileNetV3) and from-scratch semantic segmentation of Mars terrain (U-Net and
+  HRNet-OCR, 0.69 mIoU). Own contributions: outlier cleaning, AugMix, per-class
+  fine-tuning, Grad-CAM, composite loss, mask refinement, test-time augmentation.
+- **Global warming analysis** (team of 2, equal contribution, R and Python):
+  nonparametric study of temperature trends on 1978–2022 Meteostat station data:
+  per-station regression with bootstrap and permutation tests, conformal prediction of
+  future temperatures, extreme-event detection, world maps of the results.
 
 ## Certifications
 
-- CFA Level X (if applicable)
+- **CFA Level I**: candidate, exam November 2026.
+- **Claude Certified Developer – Foundations, Anthropic**: candidate, exam December 2026.
+- **Linguaskill C2 English**, Cambridge (2025).
+- **DataCamp**: Python APIs, scikit-learn, object-oriented Python (2024–2025).
+
+## Skills
+
+| | |
+|---|---|
+| **Programming** | Python, SQL (Snowflake, daily at Allianz Trade); C++, MATLAB and R (coursework and academic projects) |
+| **Machine learning & AI** | scikit-learn, XGBoost, InterpretML (Explainable Boosting), Keras/TensorFlow, hyperparameter optimisation, calibration, Claude Code |
+| **Data** | pandas, NumPy, SciPy |
+| **Quantitative methods** | Monte Carlo simulation, copulas, Markov chains, cointegration, Kalman filtering, credit risk modelling |
+| **Finance** | Credit derivatives (CDS indices), credit insurance, Solvency II, Bloomberg; derivatives pricing and hedging (Greeks), VaR and Expected Shortfall |
+| **Tools** | Git, Excel |
+
+: {.cv-table tbl-colwidths="[26,74]"}
+
+## Languages & interests
+
+| | |
+|---|---|
+| **Languages** | French (native), English (fluent, C2 certified), German (B1 certified), Japanese (basic) |
+| **Interests** | Long-distance triathlon (70.3 and 140.6), golf (handicap 3.9), basketball, skiing; reading and writing, history, cinema and filmmaking |
+
+: {.cv-table tbl-colwidths="[26,74]"}
