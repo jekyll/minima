@@ -14,7 +14,7 @@ automatiquement sur GitHub Pages.
 | `posts/AAAA-MM-JJ-titre/index.qmd` | Un article par dossier |
 | `videos.qmd` | Vidéos (intégrées depuis YouTube / Vimeo) |
 | `cv.qmd`, `files/cv.pdf` | CV en ligne et version PDF |
-| `images/profile.jpg` | Photo de profil |
+| `images/profile.png` | Photo de profil |
 | `styles.scss` | Personnalisation du style |
 | `_freeze/` | Résultats du code Python déjà exécuté (**à committer**) |
 | `.github/workflows/publish.yml` | Publication automatique à chaque push sur `master` |

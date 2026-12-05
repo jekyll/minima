@@ -1,7 +1,7 @@
 ---
 title: "Noé Debrois"
 subtitle: "Quantitative finance · Portfolio management · Economics"
-image: images/profile.jpg
+image: images/profile.png
 toc: false
 about:
   template: trestles
