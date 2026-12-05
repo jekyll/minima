@@ -1,0 +1,9 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$navbar-bg: #1f2d3d;
+
+/*-- scss:rules --*/
+.about-entity h1 { font-weight: 700; }
+.listing-title { font-weight: 600; }
+.cv-entry { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.cv-entry .when { color: $text-muted; white-space: nowrap; }

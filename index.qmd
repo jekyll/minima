@@ -1,0 +1,34 @@
+---
+title: "Noé Debrois"
+subtitle: "Quantitative finance · Portfolio management · Economics"
+image: images/profile.jpg
+toc: false
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:noe.debrois.work@gmail.com
+    - icon: github
+      text: GitHub
+      href: https://github.com/NoeDebrois
+    - icon: file-earmark-pdf
+      text: CV (PDF)
+      href: files/cv.pdf
+---
+
+Hi, I'm **Noé Debrois**. I work on financial mathematics, portfolio construction and
+macroeconomics. This site gathers my articles, videos and CV.
+
+## Interests
+
+- Stochastic calculus and derivatives pricing
+- Portfolio optimisation and risk management
+- Asset allocation and factor investing
+- Monetary economics
+
+## Latest articles
+
+See the [articles page](blog.qmd) for the full list.

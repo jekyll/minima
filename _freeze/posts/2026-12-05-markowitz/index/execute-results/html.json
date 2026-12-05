@@ -1,0 +1,12 @@
+{
+  "hash": "42f8ea5a81244a3375b854d467763e2f",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"The efficient frontier in 40 lines of Python\"\ndescription: \"Mean-variance optimisation à la Markowitz, from the formula to a plot.\"\ndate: 2026-12-05\ncategories: [portfolio management, python]\njupyter: python3\n---\n\n\n\n\n## The problem\n\nGiven $n$ assets with expected returns $\\mu \\in \\mathbb{R}^n$ and covariance matrix\n$\\Sigma$, Markowitz's problem is to find the weights $w$ that minimise risk for a\ntarget return $m$:\n\n$$\n\\min_{w} \\; w^\\top \\Sigma w\n\\quad \\text{s.t.} \\quad w^\\top \\mu = m, \\;\\; w^\\top \\mathbf{1} = 1.\n$$\n\nWith Lagrange multipliers, the solution is linear in $m$, and the minimum variance is a\nparabola in $m$:\n\n$$\n\\sigma^2(m) = \\frac{A m^2 - 2 B m + C}{AC - B^2},\n\\qquad\nA = \\mathbf{1}^\\top \\Sigma^{-1} \\mathbf{1},\\;\nB = \\mathbf{1}^\\top \\Sigma^{-1} \\mu,\\;\nC = \\mu^\\top \\Sigma^{-1} \\mu.\n$$\n\n## Simulation\n\n::: {#cell-fig-frontier .cell execution_count=1}\n``` {.python .cell-code}\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nrng = np.random.default_rng(42)\nmu = np.array([0.04, 0.06, 0.08, 0.11])\nvol = np.array([0.05, 0.10, 0.15, 0.22])\ncorr = np.array([[1.0, 0.3, 0.2, 0.1],\n                 [0.3, 1.0, 0.5, 0.3],\n                 [0.2, 0.5, 1.0, 0.6],\n                 [0.1, 0.3, 0.6, 1.0]])\nSigma = np.outer(vol, vol) * corr\n\ninv = np.linalg.inv(Sigma)\none = np.ones(len(mu))\nA, B, C = one @ inv @ one, one @ inv @ mu, mu @ inv @ mu\nm = np.linspace(0.03, 0.13, 200)\nsigma = np.sqrt((A * m**2 - 2 * B * m + C) / (A * C - B**2))\n\nw = rng.dirichlet(np.ones(len(mu)), 5000)\nr_rand = w @ mu\ns_rand = np.sqrt(np.einsum(\"ij,jk,ik->i\", w, Sigma, w))\n\nfig, ax = plt.subplots(figsize=(7, 4.5))\nax.scatter(s_rand, r_rand, s=3, alpha=0.3, label=\"Random long-only portfolios\")\nax.plot(sigma, m, color=\"C3\", lw=2, label=\"Efficient frontier\")\nax.scatter(vol, mu, color=\"k\", zorder=3, label=\"Individual assets\")\nax.set_xlabel(\"Volatility\")\nax.set_ylabel(\"Expected return\")\nax.legend(frameon=False)\nplt.show()\n```\n\n::: {.cell-output .cell-output-display}\n![Efficient frontier of four assets, with 5,000 random portfolios.](index_files/figure-html/fig-frontier-output-1.png){#fig-frontier}\n:::\n:::\n\n\nThe global minimum-variance portfolio sits at the tip of the parabola, at\n$m^\\star = B/A$.\n\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

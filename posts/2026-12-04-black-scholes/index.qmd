@@ -1,0 +1,40 @@
+---
+title: "Black–Scholes from a replicating portfolio"
+description: "Deriving the Black–Scholes PDE with Itô's lemma and a delta hedge."
+date: 2026-12-04
+categories: [financial mathematics, derivatives]
+---
+
+Assume the stock follows a geometric Brownian motion:
+
+$$
+dS_t = \mu S_t \, dt + \sigma S_t \, dW_t .
+$$
+
+Let $V(t, S)$ be the price of an option. By Itô's lemma,
+
+$$
+dV = \left( \frac{\partial V}{\partial t} + \mu S \frac{\partial V}{\partial S}
++ \tfrac12 \sigma^2 S^2 \frac{\partial^2 V}{\partial S^2} \right) dt
++ \sigma S \frac{\partial V}{\partial S} \, dW_t .
+$$
+
+Holding the option and selling $\Delta = \partial V / \partial S$ shares removes the
+$dW_t$ term. The portfolio is riskless, so it must earn the risk-free rate $r$, which
+gives the **Black–Scholes equation**:
+
+$$
+\frac{\partial V}{\partial t} + r S \frac{\partial V}{\partial S}
++ \tfrac12 \sigma^2 S^2 \frac{\partial^2 V}{\partial S^2} - r V = 0 .
+$$
+
+For a European call with strike $K$ and maturity $T$:
+
+$$
+C = S\,N(d_1) - K e^{-r(T-t)} N(d_2),
+\qquad
+d_{1,2} = \frac{\ln(S/K) + (r \pm \sigma^2/2)(T-t)}{\sigma\sqrt{T-t}} .
+$$
+
+Note that $\mu$ has disappeared: the price does not depend on the expected return of
+the stock.

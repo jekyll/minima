@@ -1,0 +1,45 @@
+---
+title: "Curriculum Vitae"
+toc: false
+---
+
+[Download the PDF version](files/cv.pdf){.btn .btn-outline-primary}
+
+## Experience
+
+::: cv-entry
+**Job title** — Company, City
+[2024 – present]{.when}
+:::
+
+- Main achievement, with a number if possible.
+- Another achievement.
+
+::: cv-entry
+**Job title** — Company, City
+[2022 – 2024]{.when}
+:::
+
+- Achievement.
+
+## Education
+
+::: cv-entry
+**MSc in Financial Mathematics** — University
+[2020 – 2022]{.when}
+:::
+
+::: cv-entry
+**BSc in Mathematics / Economics** — University
+[2017 – 2020]{.when}
+:::
+
+## Skills
+
+- **Quantitative:** stochastic calculus, Monte Carlo, optimisation, econometrics
+- **Programming:** Python (NumPy, pandas), R, SQL, VBA
+- **Languages:** French (native), English (fluent)
+
+## Certifications
+
+- CFA Level X (if applicable)

@@ -1,0 +1,69 @@
+---
+title: "The efficient frontier in 40 lines of Python"
+description: "Mean-variance optimisation à la Markowitz, from the formula to a plot."
+date: 2026-12-05
+categories: [portfolio management, python]
+jupyter: python3
+---
+
+## The problem
+
+Given $n$ assets with expected returns $\mu \in \mathbb{R}^n$ and covariance matrix
+$\Sigma$, Markowitz's problem is to find the weights $w$ that minimise risk for a
+target return $m$:
+
+$$
+\min_{w} \; w^\top \Sigma w
+\quad \text{s.t.} \quad w^\top \mu = m, \;\; w^\top \mathbf{1} = 1.
+$$
+
+With Lagrange multipliers, the solution is linear in $m$, and the minimum variance is a
+parabola in $m$:
+
+$$
+\sigma^2(m) = \frac{A m^2 - 2 B m + C}{AC - B^2},
+\qquad
+A = \mathbf{1}^\top \Sigma^{-1} \mathbf{1},\;
+B = \mathbf{1}^\top \Sigma^{-1} \mu,\;
+C = \mu^\top \Sigma^{-1} \mu.
+$$
+
+## Simulation
+
+```{python}
+#| label: fig-frontier
+#| fig-cap: "Efficient frontier of four assets, with 5,000 random portfolios."
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(42)
+mu = np.array([0.04, 0.06, 0.08, 0.11])
+vol = np.array([0.05, 0.10, 0.15, 0.22])
+corr = np.array([[1.0, 0.3, 0.2, 0.1],
+                 [0.3, 1.0, 0.5, 0.3],
+                 [0.2, 0.5, 1.0, 0.6],
+                 [0.1, 0.3, 0.6, 1.0]])
+Sigma = np.outer(vol, vol) * corr
+
+inv = np.linalg.inv(Sigma)
+one = np.ones(len(mu))
+A, B, C = one @ inv @ one, one @ inv @ mu, mu @ inv @ mu
+m = np.linspace(0.03, 0.13, 200)
+sigma = np.sqrt((A * m**2 - 2 * B * m + C) / (A * C - B**2))
+
+w = rng.dirichlet(np.ones(len(mu)), 5000)
+r_rand = w @ mu
+s_rand = np.sqrt(np.einsum("ij,jk,ik->i", w, Sigma, w))
+
+fig, ax = plt.subplots(figsize=(7, 4.5))
+ax.scatter(s_rand, r_rand, s=3, alpha=0.3, label="Random long-only portfolios")
+ax.plot(sigma, m, color="C3", lw=2, label="Efficient frontier")
+ax.scatter(vol, mu, color="k", zorder=3, label="Individual assets")
+ax.set_xlabel("Volatility")
+ax.set_ylabel("Expected return")
+ax.legend(frameon=False)
+plt.show()
+```
+
+The global minimum-variance portfolio sits at the tip of the parabola, at
+$m^\star = B/A$.

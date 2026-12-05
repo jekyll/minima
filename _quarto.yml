@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Noé Debrois"
+  description: "Financial mathematics, portfolio management and economics."
+  site-url: "https://noedebrois.github.io"
+  repo-url: "https://github.com/NoeDebrois/noedebrois.github.io"
+  open-graph: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: blog.qmd
+        text: Articles
+      - href: videos.qmd
+        text: Videos
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/NoeDebrois
+      - icon: rss
+        href: blog.xml
+  page-footer:
+    center: "© 2026 Noé Debrois · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: true
+    html-math-method: katex
+    code-copy: true
+    smooth-scroll: true
+
+execute:
+  freeze: auto   # code is run on your machine only; results are saved in _freeze/
