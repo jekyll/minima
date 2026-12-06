@@ -1,0 +1,21 @@
+---
+title: "Projects"
+subtitle: "Code from my studies and research, on GitHub"
+listing:
+  contents: projects.yml
+  type: grid
+  grid-columns: 2
+  image-height: 270px
+  max-description-length: 500
+  fields: [image, title, subtitle, description, categories]
+  sort: false
+  categories: true
+  filter-ui: false
+  sort-ui: false
+page-layout: full
+title-block-banner: true
+toc: false
+---
+
+The rest of my MSc coursework (lecture notes, labs, exams) is gathered in
+[MSc-Mathematical-Engineering](https://github.com/NoeDebrois/MSc-Mathematical-Engineering).

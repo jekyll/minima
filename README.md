@@ -10,6 +10,7 @@ automatiquement sur GitHub Pages.
 |---|---|
 | `_quarto.yml` | Configuration : titre, menu, liens, thème |
 | `index.qmd` | Page d'accueil / présentation |
+| `projects.qmd`, `projects.yml` | Page Projets : une fiche par projet dans `projects.yml` (titre, description, lien, image dans `images/projects/`) |
 | `blog.qmd` | Liste des articles (générée automatiquement) |
 | `posts/AAAA-MM-JJ-titre/index.qmd` | Un article par dossier |
 | `videos.qmd` | Vidéos (intégrées depuis YouTube / Vimeo) |

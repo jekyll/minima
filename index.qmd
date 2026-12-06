@@ -20,7 +20,7 @@ about:
 ---
 
 Hi, I'm **Noé Debrois**. I work on financial mathematics, portfolio construction and
-macroeconomics. This site gathers my articles, videos and CV.
+macroeconomics. This site gathers my projects, articles, videos and CV.
 
 ## Interests
 
@@ -28,6 +28,11 @@ macroeconomics. This site gathers my articles, videos and CV.
 - Portfolio optimisation and risk management
 - Asset allocation and factor investing
 - Monetary economics
+
+## Projects
+
+Code from my studies and research: credit pairs trading, option pricing under Lévy models, CDS
+bootstrapping, portfolio construction, Solvency II and more. See the [projects page](projects.qmd).
 
 ## Latest articles
 

@@ -1,0 +1,77 @@
+- title: "Credit Pairs Trading"
+  subtitle: "Statistical arbitrage on credit indices"
+  description: >
+    Prototype built alongside my MSc thesis. It trades the spread between iTraxx Crossover and iBoxx High Yield, and
+    between iTraxx Main and EURO STOXX 50. The hedge ratio is estimated with cointegration tests, rolling OLS and a
+    Kalman filter, and a regime-switching model is explored on top.
+  path: https://github.com/NoeDebrois/Credit-Derivatives-Statistical-Arbitrage
+  image: images/projects/credit-stat-arb.jpg
+  categories: [Credit, Python]
+
+- title: "Lévy Option Pricing"
+  subtitle: "MATLAB pricing library"
+  description: >
+    European, barrier and American options under Black–Scholes, Merton, Kou, Variance Gamma and NIG. Priced with
+    Carr–Madan FFT, the CONV method, Monte Carlo with variance reduction, Longstaff–Schwartz, and PDE/PIDE solvers.
+    Each method is checked against a closed-form price or another method.
+  path: https://github.com/NoeDebrois/Levy-Option-Pricing-Matlab
+  image: images/projects/levy-pricing.jpg
+  categories: [Derivatives, MATLAB]
+
+- title: "CDS Curve Bootstrap"
+  subtitle: "Survival probabilities from CDS spreads"
+  description: >
+    Bootstraps a discount curve from deposits, futures and swaps, then the survival-probability and hazard-rate curves
+    from CDS spreads. Three methods (no accrual, with accrual, Jarrow–Turnbull) are compared.
+  path: https://github.com/NoeDebrois/CDS-Bootstrap-Matlab
+  image: images/projects/cds-bootstrap.jpg
+  categories: [Credit, MATLAB]
+
+- title: "Portfolio Construction"
+  subtitle: "16 allocation strategies, tested out of sample"
+  description: >
+    Team project on S&P 500 sector and factor indices: constrained mean-variance, resampling, Black–Litterman,
+    maximum diversification, risk entropy, PCA and Expected Shortfall. Out of sample, the concentrated max-Sharpe
+    portfolios degrade while the diversified ones hold.
+  path: https://github.com/NoeDebrois/Computational_Mathematics/tree/main/Lectures/Portfolio%20Management
+  image: images/projects/portfolio.jpg
+  categories: [Portfolio, MATLAB]
+
+- title: "Solvency II SCR"
+  subtitle: "Capital requirement of a unit-linked life policy"
+  description: >
+    Monte Carlo projection of a unit-linked life insurance policy: assets, mortality, lapses, expenses and commissions.
+    The equity, property, interest-rate, mortality and lapse shocks are aggregated into the Basic SCR, discounting on
+    the EIOPA risk-free curve.
+  path: https://github.com/NoeDebrois/Solvency-II-SCR-Project
+  image: images/projects/solvency-ii.jpg
+  categories: [Insurance, Python]
+
+- title: "Is the World Warming Everywhere?"
+  subtitle: "Non-parametric statistics on 1,315 weather stations"
+  description: >
+    Permutation tests and bootstrap per station and month, world maps of adjusted p-values, full conformal prediction
+    up to 2050, and the detection of extreme events. Data: Meteostat, 1978–2022.
+  path: https://github.com/NoeDebrois/Climate-Change-Nonparametric-Statistics
+  image: images/projects/climate-nps.jpg
+  categories: [Statistics, R, Python]
+
+- title: "Blood Cell Classification"
+  subtitle: "Transfer learning and fine-tuning"
+  description: >
+    Classifies blood cell images into 8 classes. The pipeline cleans the planted outliers and duplicates, augments the
+    data with AugMix and RandAugment, then fine-tunes MobileNetV3, InceptionResNetV2 and EfficientNetV2. Grad-CAM
+    shows what the network looks at.
+  path: https://github.com/NoeDebrois/Blood-Cell-Classification-CNN
+  image: images/projects/blood-cells.jpg
+  categories: [Deep learning, Python]
+
+- title: "Radiation Anomaly Detection"
+  subtitle: "Matrix Profile and LSTM on a gamma dose-rate signal"
+  description: >
+    CentraleSupélec project with the L2S laboratory. Recurring motifs are found with the Matrix Profile and grouped
+    with k-means. Anomalies are detected with an LSTM forecast and the dynamic thresholding of Hundman et al. (NASA),
+    and compared with Gradient Boosting and ARIMA.
+  path: https://github.com/NoeDebrois/Radiation-Anomaly-Detection
+  image: images/projects/radiation-anomaly.jpg
+  categories: [Time series, Deep learning, Python]

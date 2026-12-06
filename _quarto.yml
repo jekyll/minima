@@ -12,6 +12,8 @@ website:
     left:
       - href: index.qmd
         text: About
+      - href: projects.qmd
+        text: Projects
       - href: blog.qmd
         text: Articles
       - href: videos.qmd
